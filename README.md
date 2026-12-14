@@ -1,2 +1,2 @@
-# daykit
-Your day, your plan, your pace.
+# DayKit – školský prototyp
+Bez účtu. Údaje plánovača sú lokálne v prehliadači. Staré účty a cloudové záznamy sa automaticky neprenášajú ani nevymazávajú. Pred vypnutím pôvodnej databázy umožni používateľom export ich údajov, ak je potrebný. V Supabase samostatne ukonči pôvodnú službu a vyrieš výmaz údajov a záloh. Nová verzia nepoužíva Supabase. Na GitHub Pages nahraj súbory do pôvodného koreňového priečinka. Over HTTPS, obnovenie stránky a funkcie na mobile. Staré offline kópie sa aktualizujú po pripojení. Lokálne údaje nie sú šifrované. Nepoužívaj na citlivé údaje.
